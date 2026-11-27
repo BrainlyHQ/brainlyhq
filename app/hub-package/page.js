@@ -1,12 +1,12 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 
 const DATABASE_API_URL = "https://script.google.com/macros/s/AKfycbz8b4O-3LXd4ZVbQb3YDoueoaK-wzJvOBUlDG6BqT1IOloyFrhMLClg-5tqDcWWyHPu/exec";
 
-export default function HubPackagePage() {
+function HubPackageContent() {
     const searchParams = useSearchParams();
     const packageId = searchParams.get('id');
 
@@ -269,5 +269,17 @@ export default function HubPackagePage() {
                 </div>
             )}
         </main>
+    );
+}
+
+export default function HubPackagePage() {
+    return (
+        <Suspense fallback={
+            <div style={{ textAlign: 'center', padding: '60px 0', color: 'var(--text-secondary)' }}>
+                Loading package...
+            </div>
+        }>
+            <HubPackageContent />
+        </Suspense>
     );
 }

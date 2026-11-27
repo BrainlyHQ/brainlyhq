@@ -10,6 +10,9 @@ export const metadata = {
         apple: '/assets/icon-192.png',
     },
     manifest: '/manifest.json',
+};
+
+export const viewport = {
     themeColor: '#3da80a',
 };
 
