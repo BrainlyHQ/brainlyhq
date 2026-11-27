@@ -27,19 +27,25 @@ We engineer advanced bots, cross-platform modules, and data synchronization arra
 
 Our ecosystem integrates custom frontend hubs, automated data synchronization pipelines, and community automation tools:
 
-* **Frontend Engine**: Native HTML5, CSS3 (Custom Design Tokens & Themes), Modern Vanilla JS (ES6+).
-* **Backend & Data Pipeline**: Google Apps Script API (`JSONP` architecture) backed by structured Google Sheets databases.
-* **Performance Architecture**: Zero-latency rendering using client-side `localStorage` caching with automatic API fallback arrays.
-* **Community Automation**: Slack & Discord bot integrations, gamification engines, and infrastructure monitor arrays.
+* **Framework**: Next.js 14 (App Router) with standard JavaScript (`.js` files, without TypeScript).
+* **Styling**: Google/Apple-inspired minimalist design tokens, responsive typography, and dynamic glassmorphism.
+* **Backend & Data Pipeline**: Next.js Route Handlers (`app/api/chat/route.js`) with Groq Llama 3.3, and Google Apps Script JSONP APIs.
+* **Community Automation**: Slack & Discord bot integrations, verification security gates, and live markdown preview utilities.
 
 ---
 
-## 👥 Contributing
+## 👥 Development
 
-1. Create a feature branch (`git checkout -b feature/your-feature-name`).
-2. Commit your changes (`git commit -m 'Add new module/feature'`).
-3. Push to the branch (`git push origin feature/your-feature-name`).
-4. Open a Pull Request for review.
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+```bash
+npm run build
+npm run start
+```
 
 ---
 
